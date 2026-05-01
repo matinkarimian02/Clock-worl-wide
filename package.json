@@ -1,0 +1,8 @@
+{
+  "name": "Clock_worlwide",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "All over world clock time real time",
+  "private": true,
+  "license": "MIT"
+}
